@@ -1,4 +1,5 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { runInNewContext } from "node:vm";
 
 const root = "outputs/naruto-kayou";
 const cardsSource = `${root}/data/cards.js`;
@@ -79,7 +80,7 @@ function pageHtml(rarity, slug, count) {
         <div class="section-head">
           <div>
             <a class="ghost-button" href="../index.html">Toutes les raretés</a>
-            <a class="ghost-button" href="../../index.html">Toutes les licences</a>
+            <a class="ghost-button" href="../../../index.html">Toutes les licences</a>
             <h2 id="cardsTitle">Cartes ${escapeHtml(rarity)}</h2>
           </div>
           <p id="cardsNote" class="section-note">Triées par série puis numéro</p>
@@ -147,7 +148,7 @@ function pageHtml(rarity, slug, count) {
     <a class="filter-jump" href="#filters" aria-label="Revenir aux filtres">Filtres</a>
 
     <footer>
-      <p>Remerciements : checklist initiale constituée à partir des informations publiques de Narutopia, puis localisée pour ce site.</p>
+      <p>Sources : checklist initiale Narutopia et catalogue officiel Kayou sur WeChat.</p>
     </footer>
 
     <script src="../data/card-keys.js"></script>
@@ -159,6 +160,23 @@ function pageHtml(rarity, slug, count) {
 }
 
 const cards = extractCards(await readFile(cardsSource, "utf8"));
+// Generated rarity files also contain locally optimized image metadata.
+const localizedImages = new Map();
+const imageFields = ["image", "fullImage", "imageWidth", "imageHeight", "imageOrientation"];
+for (const file of await readdir(`${root}/data/rarities`)) {
+  if (!file.endsWith(".js")) continue;
+  const window = {};
+  runInNewContext(await readFile(`${root}/data/rarities/${file}`, "utf8"), { window });
+  for (const card of window.NARUTO_KAYOU_RARITY_CARDS || []) {
+    if (!card.image?.startsWith("../assets/")) continue;
+    localizedImages.set(card.reference || card.id, Object.fromEntries(
+      imageFields.filter((field) => card[field] !== undefined).map((field) => [field, card[field]])
+    ));
+  }
+}
+for (const card of cards) {
+  Object.assign(card, localizedImages.get(card.reference || card.id));
+}
 const groups = new Map();
 for (const card of cards) {
   if (!groups.has(card.rarity)) groups.set(card.rarity, []);

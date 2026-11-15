@@ -1,4 +1,4 @@
-window.NARUTO_KAYOU_RARITY = {"rarity":"SE","slug":"se","count":25,"seriesCount":5,"href":"./rarites/se.html"};
+window.NARUTO_KAYOU_RARITY = {"rarity":"SE","slug":"se","count":29,"seriesCount":6,"href":"./rarites/se.html"};
 window.NARUTO_KAYOU_RARITY_CARDS = [
   {
     "id": "SE-002",
@@ -398,6 +398,70 @@ window.NARUTO_KAYOU_RARITY_CARDS = [
     "imageAlt": "Carte Naruto Kayou NRZ08-SE-004 rarete SE Serie 8 10 Yuan",
     "imageWidth": 213,
     "imageHeight": 300,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "NRZ09-SE-001",
+    "reference": "NRZ09-SE-001",
+    "rarity": "SE",
+    "series": "Serie 9",
+    "display": "10 Yuan",
+    "name": "",
+    "type": "Carte",
+    "source": "Kayou - catalogue officiel WeChat",
+    "image": "../assets/cards/wave-9/se/NRZ09-SE-001.webp",
+    "fullImage": "../assets/cards/wave-9/se/NRZ09-SE-001.webp",
+    "imageAlt": "Carte Naruto Kayou NRZ09-SE-001, wave 9, SE",
+    "imageWidth": 220,
+    "imageHeight": 305,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "NRZ09-SE-002",
+    "reference": "NRZ09-SE-002",
+    "rarity": "SE",
+    "series": "Serie 9",
+    "display": "10 Yuan",
+    "name": "",
+    "type": "Carte",
+    "source": "Kayou - catalogue officiel WeChat",
+    "image": "../assets/cards/wave-9/se/NRZ09-SE-002.webp",
+    "fullImage": "../assets/cards/wave-9/se/NRZ09-SE-002.webp",
+    "imageAlt": "Carte Naruto Kayou NRZ09-SE-002, wave 9, SE",
+    "imageWidth": 220,
+    "imageHeight": 305,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "NRZ09-SE-003",
+    "reference": "NRZ09-SE-003",
+    "rarity": "SE",
+    "series": "Serie 9",
+    "display": "10 Yuan",
+    "name": "",
+    "type": "Carte",
+    "source": "Kayou - catalogue officiel WeChat",
+    "image": "../assets/cards/wave-9/se/NRZ09-SE-003.webp",
+    "fullImage": "../assets/cards/wave-9/se/NRZ09-SE-003.webp",
+    "imageAlt": "Carte Naruto Kayou NRZ09-SE-003, wave 9, SE",
+    "imageWidth": 220,
+    "imageHeight": 305,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "NRZ09-SE-004",
+    "reference": "NRZ09-SE-004",
+    "rarity": "SE",
+    "series": "Serie 9",
+    "display": "10 Yuan",
+    "name": "",
+    "type": "Carte",
+    "source": "Kayou - catalogue officiel WeChat",
+    "image": "../assets/cards/wave-9/se/NRZ09-SE-004.webp",
+    "fullImage": "../assets/cards/wave-9/se/NRZ09-SE-004.webp",
+    "imageAlt": "Carte Naruto Kayou NRZ09-SE-004, wave 9, SE",
+    "imageWidth": 220,
+    "imageHeight": 305,
     "imageOrientation": "portrait"
   }
 ];

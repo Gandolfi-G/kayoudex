@@ -2,21 +2,21 @@ window.NARUTO_KAYOU_RARITIES = [
   {
     "rarity": "R",
     "slug": "r",
-    "count": 410,
+    "count": 427,
     "seriesCount": 9,
     "href": "./rarites/r.html"
   },
   {
     "rarity": "SR",
     "slug": "sr",
-    "count": 228,
+    "count": 248,
     "seriesCount": 9,
     "href": "./rarites/sr.html"
   },
   {
     "rarity": "SSR",
     "slug": "ssr",
-    "count": 281,
+    "count": 294,
     "seriesCount": 9,
     "href": "./rarites/ssr.html"
   },
@@ -30,8 +30,8 @@ window.NARUTO_KAYOU_RARITIES = [
   {
     "rarity": "HR",
     "slug": "hr",
-    "count": 240,
-    "seriesCount": 6,
+    "count": 260,
+    "seriesCount": 7,
     "href": "./rarites/hr.html"
   },
   {
@@ -44,7 +44,7 @@ window.NARUTO_KAYOU_RARITIES = [
   {
     "rarity": "UR",
     "slug": "ur",
-    "count": 227,
+    "count": 263,
     "seriesCount": 10,
     "href": "./rarites/ur.html"
   },
@@ -58,7 +58,7 @@ window.NARUTO_KAYOU_RARITIES = [
   {
     "rarity": "AR",
     "slug": "ar",
-    "count": 105,
+    "count": 113,
     "seriesCount": 9,
     "href": "./rarites/ar.html"
   },
@@ -86,21 +86,21 @@ window.NARUTO_KAYOU_RARITIES = [
   {
     "rarity": "PU",
     "slug": "pu",
-    "count": 24,
-    "seriesCount": 3,
+    "count": 30,
+    "seriesCount": 4,
     "href": "./rarites/pu.html"
   },
   {
     "rarity": "SP",
     "slug": "sp",
-    "count": 92,
-    "seriesCount": 8,
+    "count": 108,
+    "seriesCount": 9,
     "href": "./rarites/sp.html"
   },
   {
     "rarity": "MR",
     "slug": "mr",
-    "count": 95,
+    "count": 103,
     "seriesCount": 8,
     "href": "./rarites/mr.html"
   },
@@ -128,15 +128,15 @@ window.NARUTO_KAYOU_RARITIES = [
   {
     "rarity": "BP",
     "slug": "bp",
-    "count": 48,
-    "seriesCount": 8,
+    "count": 53,
+    "seriesCount": 9,
     "href": "./rarites/bp.html"
   },
   {
     "rarity": "SE",
     "slug": "se",
-    "count": 25,
-    "seriesCount": 5,
+    "count": 29,
+    "seriesCount": 6,
     "href": "./rarites/se.html"
   },
   {

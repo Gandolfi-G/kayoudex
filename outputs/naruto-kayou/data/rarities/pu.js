@@ -1,4 +1,4 @@
-window.NARUTO_KAYOU_RARITY = {"rarity":"PU","slug":"pu","count":24,"seriesCount":3,"href":"./rarites/pu.html"};
+window.NARUTO_KAYOU_RARITY = {"rarity":"PU","slug":"pu","count":30,"seriesCount":4,"href":"./rarites/pu.html"};
 window.NARUTO_KAYOU_RARITY_CARDS = [
   {
     "id": "NRZ06-PU-001",
@@ -382,6 +382,102 @@ window.NARUTO_KAYOU_RARITY_CARDS = [
     "imageAlt": "Carte Naruto Kayou NRZ08-PU-008 rarete PU Serie 8 10 Yuan",
     "imageWidth": 216,
     "imageHeight": 300,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "NRZ09-PU-001",
+    "reference": "NRZ09-PU-001",
+    "rarity": "PU",
+    "series": "Serie 9",
+    "display": "10 Yuan",
+    "name": "",
+    "type": "Carte",
+    "source": "Kayou - catalogue officiel WeChat",
+    "image": "../assets/cards/wave-9/pu/NRZ09-PU-001.webp",
+    "fullImage": "../assets/cards/wave-9/pu/NRZ09-PU-001.webp",
+    "imageAlt": "Carte Naruto Kayou NRZ09-PU-001, wave 9, PU",
+    "imageWidth": 220,
+    "imageHeight": 305,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "NRZ09-PU-002",
+    "reference": "NRZ09-PU-002",
+    "rarity": "PU",
+    "series": "Serie 9",
+    "display": "10 Yuan",
+    "name": "",
+    "type": "Carte",
+    "source": "Kayou - catalogue officiel WeChat",
+    "image": "../assets/cards/wave-9/pu/NRZ09-PU-002.webp",
+    "fullImage": "../assets/cards/wave-9/pu/NRZ09-PU-002.webp",
+    "imageAlt": "Carte Naruto Kayou NRZ09-PU-002, wave 9, PU",
+    "imageWidth": 220,
+    "imageHeight": 305,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "NRZ09-PU-003",
+    "reference": "NRZ09-PU-003",
+    "rarity": "PU",
+    "series": "Serie 9",
+    "display": "10 Yuan",
+    "name": "",
+    "type": "Carte",
+    "source": "Kayou - catalogue officiel WeChat",
+    "image": "../assets/cards/wave-9/pu/NRZ09-PU-003.webp",
+    "fullImage": "../assets/cards/wave-9/pu/NRZ09-PU-003.webp",
+    "imageAlt": "Carte Naruto Kayou NRZ09-PU-003, wave 9, PU",
+    "imageWidth": 220,
+    "imageHeight": 305,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "NRZ09-PU-004",
+    "reference": "NRZ09-PU-004",
+    "rarity": "PU",
+    "series": "Serie 9",
+    "display": "10 Yuan",
+    "name": "",
+    "type": "Carte",
+    "source": "Kayou - catalogue officiel WeChat",
+    "image": "../assets/cards/wave-9/pu/NRZ09-PU-004.webp",
+    "fullImage": "../assets/cards/wave-9/pu/NRZ09-PU-004.webp",
+    "imageAlt": "Carte Naruto Kayou NRZ09-PU-004, wave 9, PU",
+    "imageWidth": 220,
+    "imageHeight": 305,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "NRZ09-PU-005",
+    "reference": "NRZ09-PU-005",
+    "rarity": "PU",
+    "series": "Serie 9",
+    "display": "10 Yuan",
+    "name": "",
+    "type": "Carte",
+    "source": "Kayou - catalogue officiel WeChat",
+    "image": "../assets/cards/wave-9/pu/NRZ09-PU-005.webp",
+    "fullImage": "../assets/cards/wave-9/pu/NRZ09-PU-005.webp",
+    "imageAlt": "Carte Naruto Kayou NRZ09-PU-005, wave 9, PU",
+    "imageWidth": 220,
+    "imageHeight": 305,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "NRZ09-PU-006",
+    "reference": "NRZ09-PU-006",
+    "rarity": "PU",
+    "series": "Serie 9",
+    "display": "10 Yuan",
+    "name": "",
+    "type": "Carte",
+    "source": "Kayou - catalogue officiel WeChat",
+    "image": "../assets/cards/wave-9/pu/NRZ09-PU-006.webp",
+    "fullImage": "../assets/cards/wave-9/pu/NRZ09-PU-006.webp",
+    "imageAlt": "Carte Naruto Kayou NRZ09-PU-006, wave 9, PU",
+    "imageWidth": 220,
+    "imageHeight": 305,
     "imageOrientation": "portrait"
   }
 ];
