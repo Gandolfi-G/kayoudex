@@ -284,10 +284,16 @@
             <span class="sr-only">${cardOwned ? "Carte possédée" : "Carte non possédée"}</span>
           </button>
           <div class="visual-info">
+            <h3 itemprop="name">${escapeHtml(card.reference || card.id)}</h3>
+            <p>
+              <span class="rarity">${escapeHtml(card.rarity)}</span>
+              <span>${escapeHtml(card.series)}</span>
+              ${card.display ? `<span>${escapeHtml(card.display)}</span>` : ""}
+            </p>
             <div class="collection-controls">
-              <label class="card-owned-toggle">
-                <input class="owned-checkbox" type="checkbox" value="${escapeHtml(key)}" ${cardOwned ? "checked" : ""}>
-                <span>Je l'ai</span>
+              <label class="card-owned-toggle" title="Carte possédée">
+                <input class="owned-checkbox" type="checkbox" value="${escapeHtml(key)}" aria-label="Carte possédée : ${escapeHtml(card.reference || card.id)}" ${cardOwned ? "checked" : ""}>
+                <span class="sr-only">Je l'ai</span>
               </label>
               <label class="quantity-field">
                 <span>Total</span>
@@ -298,12 +304,6 @@
                 <input class="quantity-input" type="number" inputmode="numeric" min="0" max="999" value="${entry.graded}" data-field="graded" data-card-key="${escapeHtml(key)}" aria-label="Nombre de cartes gradées ${escapeHtml(card.reference || card.id)}">
               </label>
             </div>
-            <h3 itemprop="name">${escapeHtml(card.reference || card.id)}</h3>
-            <p>
-              <span class="rarity">${escapeHtml(card.rarity)}</span>
-              <span>${escapeHtml(card.series)}</span>
-              ${card.display ? `<span>${escapeHtml(card.display)}</span>` : ""}
-            </p>
           </div>
         </article>
       `;

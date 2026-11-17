@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Naruto Kayou - SSR</title>
     <meta name="description" content="Liste compacte des cartes Naruto Kayou de rareté SSR, avec visuels, références, séries et displays.">
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../styles.css?v=20261117">
   </head>
   <body data-page="rarity" data-collection-key="naruto-kayou" data-card-label="Carte Naruto Kayou">
     <header class="topbar">
@@ -23,9 +23,9 @@
       <section class="list-panel" aria-labelledby="cardsTitle">
         <div class="section-head">
           <div>
-            <a class="ghost-button" href="../index.html">Toutes les raretés</a>
+            <a class="ghost-button" href="../index.html"><img class="icon" src="../../../assets/icons/arrow-left.svg" width="14" height="14" alt="">Toutes les raretés</a>
             <a class="ghost-button" href="../../../index.html">Toutes les licences</a>
-            <h2 id="cardsTitle">Cartes SSR</h2>
+            <h2 id="cardsTitle" class="sr-only">Cartes SSR</h2>
           </div>
           <p id="cardsNote" class="section-note">Triées par série puis numéro</p>
         </div>
@@ -55,7 +55,7 @@
             </select>
           </label>
 
-          <button id="clearFilters" class="filter-reset" type="button" disabled>Réinitialiser</button>
+          <button id="clearFilters" class="filter-reset" type="button" title="Réinitialiser les filtres" aria-label="Réinitialiser les filtres" disabled><img class="icon" src="../../../assets/icons/rotate-ccw.svg" width="18" height="18" alt=""></button>
         </section>
 
         <section class="collection-panel" aria-label="Gestion de la collection">
@@ -71,10 +71,9 @@
           <details class="backup-panel">
             <summary>Fichier de collection</summary>
             <div class="backup-grid">
-              <p class="backup-help">Télécharge un fichier JSON pour sauvegarder ou partager ta collection, puis réimporte-le pour retrouver le total d'exemplaires et le sous-total de cartes gradées.</p>
               <div class="backup-actions">
-                <button id="downloadCollection" class="secondary-button" type="button">Télécharger</button>
-                <button id="importCollection" class="secondary-button" type="button">Importer</button>
+                <button id="downloadCollection" class="secondary-button" type="button"><img class="icon" src="../../../assets/icons/download.svg" width="15" height="15" alt="">Télécharger</button>
+                <button id="importCollection" class="secondary-button" type="button"><img class="icon" src="../../../assets/icons/upload.svg" width="15" height="15" alt="">Importer</button>
                 <input id="collectionFile" type="file" accept="application/json,.json,.txt" hidden>
               </div>
               <p id="backupStatus" class="backup-status" aria-live="polite"></p>
@@ -89,7 +88,7 @@
       </section>
     </main>
 
-    <a class="filter-jump" href="#filters" aria-label="Revenir aux filtres">Filtres</a>
+    <a class="filter-jump" href="#filters" aria-label="Revenir aux filtres"><img class="icon" src="../../../assets/icons/sliders-horizontal.svg" width="18" height="18" alt="">Filtres</a>
 
     <footer>
       <p>Sources : checklist initiale Narutopia et catalogue officiel Kayou sur WeChat.</p>
@@ -97,6 +96,6 @@
 
     <script src="../data/card-keys.js"></script>
     <script src="../data/rarities/ssr.js"></script>
-    <script src="../rarity-page.js"></script>
+    <script src="../rarity-page.js?v=20261117"></script>
   </body>
 </html>

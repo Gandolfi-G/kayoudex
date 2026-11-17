@@ -46,7 +46,7 @@ function pageHtml(rarity, slug, count) {
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bob l'éponge - ${escapeHtml(rarity)}</title>
     <meta name="description" content="Liste compacte des cartes Bob l'éponge de rareté ${escapeHtml(rarity)}, avec visuels, références, waves et variantes.">
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../styles.css?v=20261117">
   </head>
   <body data-page="rarity" data-collection-key="bob-eponge" data-card-label="Carte Bob l'éponge">
     <header class="topbar">
@@ -64,9 +64,9 @@ function pageHtml(rarity, slug, count) {
       <section class="list-panel" aria-labelledby="cardsTitle">
         <div class="section-head">
           <div>
-            <a class="ghost-button" href="../index.html">Toutes les raretés</a>
-            <a class="ghost-button" href="../../index.html">Toutes les licences</a>
-            <h2 id="cardsTitle">Cartes ${escapeHtml(rarity)}</h2>
+            <a class="ghost-button" href="../index.html"><img class="icon" src="../../../assets/icons/arrow-left.svg" width="14" height="14" alt="">Toutes les raretés</a>
+            <a class="ghost-button" href="../../../index.html">Toutes les licences</a>
+            <h2 id="cardsTitle" class="sr-only">Cartes ${escapeHtml(rarity)}</h2>
           </div>
           <p id="cardsNote" class="section-note">Triées par wave puis numéro</p>
         </div>
@@ -96,7 +96,7 @@ function pageHtml(rarity, slug, count) {
             </select>
           </label>
 
-          <button id="clearFilters" class="filter-reset" type="button" disabled>Réinitialiser</button>
+          <button id="clearFilters" class="filter-reset" type="button" title="Réinitialiser les filtres" aria-label="Réinitialiser les filtres" disabled><img class="icon" src="../../../assets/icons/rotate-ccw.svg" width="18" height="18" alt=""></button>
         </section>
 
         <section class="collection-panel" aria-label="Gestion de la collection">
@@ -112,10 +112,9 @@ function pageHtml(rarity, slug, count) {
           <details class="backup-panel">
             <summary>Fichier de collection</summary>
             <div class="backup-grid">
-              <p class="backup-help">Télécharge un fichier JSON pour sauvegarder ou partager ta collection, puis réimporte-le pour retrouver le total d'exemplaires et le sous-total de cartes gradées.</p>
               <div class="backup-actions">
-                <button id="downloadCollection" class="secondary-button" type="button">Télécharger</button>
-                <button id="importCollection" class="secondary-button" type="button">Importer</button>
+                <button id="downloadCollection" class="secondary-button" type="button"><img class="icon" src="../../../assets/icons/download.svg" width="15" height="15" alt="">Télécharger</button>
+                <button id="importCollection" class="secondary-button" type="button"><img class="icon" src="../../../assets/icons/upload.svg" width="15" height="15" alt="">Importer</button>
                 <input id="collectionFile" type="file" accept="application/json,.json,.txt" hidden>
               </div>
               <p id="backupStatus" class="backup-status" aria-live="polite"></p>
@@ -130,7 +129,7 @@ function pageHtml(rarity, slug, count) {
       </section>
     </main>
 
-    <a class="filter-jump" href="#filters" aria-label="Revenir aux filtres">Filtres</a>
+    <a class="filter-jump" href="#filters" aria-label="Revenir aux filtres"><img class="icon" src="../../../assets/icons/sliders-horizontal.svg" width="18" height="18" alt="">Filtres</a>
 
     <footer>
       <p>Checklist Bob l'éponge générée depuis les visuels fournis localement.</p>
@@ -138,7 +137,7 @@ function pageHtml(rarity, slug, count) {
 
     <script src="../data/card-keys.js"></script>
     <script src="../data/rarities/${slug}.js"></script>
-    <script src="../rarity-page.js"></script>
+    <script src="../rarity-page.js?v=20261117"></script>
   </body>
 </html>
 `;
@@ -152,7 +151,7 @@ function indexHtml(totalCards, rarityCount) {
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bob l'éponge - Raretés</title>
     <meta name="description" content="Liste visuelle des raretés Bob l'éponge avec pages dédiées, visuels légers et suivi de collection.">
-    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./styles.css?v=20261117">
   </head>
   <body>
     <header class="topbar">
@@ -170,7 +169,7 @@ function indexHtml(totalCards, rarityCount) {
       <section class="rarity-overview" aria-labelledby="rarityTitle">
         <div class="section-head">
           <div>
-            <a class="ghost-button" href="../../index.html">Toutes les licences</a>
+            <a class="ghost-button" href="../../index.html"><img class="icon" src="../../assets/icons/arrow-left.svg" width="14" height="14" alt="">Toutes les licences</a>
             <p class="eyebrow">Choix de la liste</p>
             <h2 id="rarityTitle">Raretés Bob l'éponge</h2>
           </div>
@@ -190,7 +189,7 @@ function indexHtml(totalCards, rarityCount) {
     </main>
 
     <footer>
-      <p>Chaque rareté ouvre une page dédiée pour garder le site rapide, même avec les visuels.</p>
+      <p>Kayoudex · Bob l'éponge</p>
     </footer>
 
     <script src="./data/rarities-summary.js"></script>
