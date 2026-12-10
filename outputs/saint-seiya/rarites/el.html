@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Saint Seiya - EL</title>
+    <meta name="description" content="Cartes Saint Seiya Kayou EL du pack sp&#233;cial, avec suivi de collection.">
+    <link rel="stylesheet" href="../styles.css?v=20261117">
+  </head>
+  <body data-page="rarity" data-collection-key="saint-seiya" data-card-label="Carte Saint Seiya" data-display-filter-label="Toutes les &#233;ditions">
+    <header class="topbar">
+      <div><p class="eyebrow">Saint Seiya &middot; Pack sp&#233;cial</p><h1>EL</h1></div>
+      <div class="stats" aria-label="Statistiques de la liste">
+        <span><strong id="totalCards">12</strong> cartes</span>
+        <span><strong id="visibleCards">12</strong> affich&#233;es</span>
+      </div>
+    </header>
+    <main>
+      <section class="list-panel" aria-labelledby="cardsTitle">
+        <div class="section-head">
+          <div>
+            <a class="ghost-button" href="../index.html"><img class="icon" src="../../../assets/icons/arrow-left.svg" width="14" height="14" alt="">Toutes les raret&#233;s</a>
+            <a class="ghost-button" href="../../../index.html">Toutes les licences</a>
+            <h2 id="cardsTitle" class="sr-only">Cartes EL</h2>
+          </div>
+          <p id="cardsNote" class="section-note">Pack sp&#233;cial</p>
+        </div>
+        <section id="filters" class="controls" aria-label="Filtres de recherche">
+          <label class="search"><span>Recherche</span><input id="searchInput" type="search" placeholder="R&#233;f&#233;rence, personnage..." autocomplete="off" inputmode="search"></label>
+          <label><span>S&#233;rie</span><select id="seriesFilter"></select></label>
+          <label><span>&#201;dition</span><select id="displayFilter"></select></label>
+          <label><span>Collection</span><select id="ownershipFilter">
+            <option value="">Toutes les cartes</option><option value="owned">Poss&#233;d&#233;es</option><option value="missing">Manquantes</option>
+          </select></label>
+          <button id="clearFilters" class="filter-reset" type="button" title="R&#233;initialiser les filtres" aria-label="R&#233;initialiser les filtres" disabled><img class="icon" src="../../../assets/icons/rotate-ccw.svg" width="18" height="18" alt=""></button>
+        </section>
+        <section class="collection-panel" aria-label="Gestion de la collection">
+          <div class="collection-count">
+            <strong id="ownedCards">0</strong><span>/</span><span id="collectionTotal">12</span><span>cartes poss&#233;d&#233;es</span>
+            <span class="count-extra"><strong id="ownedCopies">0</strong> exemplaires</span>
+            <span class="count-extra"><strong id="gradedCards">0</strong> grad&#233;es</span>
+          </div>
+          <details class="backup-panel">
+            <summary>Fichier de collection</summary>
+            <div class="backup-grid">
+              <div class="backup-actions">
+                <button id="downloadCollection" class="secondary-button" type="button"><img class="icon" src="../../../assets/icons/download.svg" width="15" height="15" alt="">T&#233;l&#233;charger</button>
+                <button id="importCollection" class="secondary-button" type="button"><img class="icon" src="../../../assets/icons/upload.svg" width="15" height="15" alt="">Importer</button>
+                <input id="collectionFile" type="file" accept="application/json,.json,.txt" hidden>
+              </div>
+              <p id="backupStatus" class="backup-status" aria-live="polite"></p>
+            </div>
+          </details>
+        </section>
+        <section class="cards-grid-wrap" aria-label="Liste des visuels EL">
+          <div id="cardsTable" class="visual-grid"></div>
+          <p id="emptyState" class="empty" hidden>Aucune carte ne correspond aux filtres.</p>
+        </section>
+      </section>
+    </main>
+    <a class="filter-jump" href="#filters" aria-label="Revenir aux filtres"><img class="icon" src="../../../assets/icons/sliders-horizontal.svg" width="18" height="18" alt="">Filtres</a>
+    <footer><p>Kayoudex &middot; Saint Seiya &middot; Catalogue Kayou</p></footer>
+    <script src="../data/card-keys.js"></script>
+    <script src="../data/rarities/el.js"></script>
+    <script src="../rarity-page.js?v=20261210"></script>
+  </body>
+</html>

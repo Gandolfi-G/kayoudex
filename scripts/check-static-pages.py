@@ -37,7 +37,7 @@ class PageChecker(HTMLParser):
 
 
 pages = [ROOT / 'index.html']
-for collection in ('naruto-kayou', 'bob-eponge'):
+for collection in ('naruto-kayou', 'bob-eponge', 'saint-seiya'):
     site = ROOT / 'outputs' / collection
     pages.append(site / 'index.html')
     pages.extend(sorted((site / 'rarites').glob('*.html')))
@@ -51,8 +51,9 @@ for page in pages:
                 'displayFilter', 'ownershipFilter', 'ownedCards',
                 'collectionFile'} <= parser.ids, page
 
-for filename in ('styles.css', 'rarity-page.js'):
-    assert (ROOT / 'outputs/naruto-kayou' / filename).read_bytes() == (
-        ROOT / 'outputs/bob-eponge' / filename).read_bytes(), filename
+for filename in ('styles.css', 'rarity-page.js', 'index-app.js'):
+    for collection in ('bob-eponge', 'saint-seiya'):
+        assert (ROOT / 'outputs/naruto-kayou' / filename).read_bytes() == (
+            ROOT / 'outputs' / collection / filename).read_bytes(), filename
 
 print(f'OK: {len(pages)} pages, local links, icons, accessible controls, shared styles.')

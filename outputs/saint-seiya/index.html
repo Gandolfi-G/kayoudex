@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Saint Seiya - Raret&#233;s</title>
+    <meta name="description" content="Les Chevaliers du Zodiaque : cartes Saint Seiya Kayou du pack sp&#233;cial, variantes et &#233;ditions limit&#233;es.">
+    <link rel="stylesheet" href="./styles.css?v=20261117">
+  </head>
+  <body>
+    <header class="topbar">
+      <div><p class="eyebrow">Les Chevaliers du Zodiaque &middot; Pack sp&#233;cial</p><h1>Saint Seiya</h1></div>
+      <div class="stats" aria-label="Statistiques de la liste">
+        <span><strong id="totalCards">335</strong> cartes</span>
+        <span><strong id="visibleCards">16</strong> raret&#233;s</span>
+      </div>
+    </header>
+    <main>
+      <section class="rarity-overview" aria-labelledby="rarityTitle">
+        <div class="section-head">
+          <div>
+            <a class="ghost-button" href="../../index.html"><img class="icon" src="../../assets/icons/arrow-left.svg" width="14" height="14" alt="">Toutes les licences</a>
+            <p class="eyebrow">Choix de la liste</p><h2 id="rarityTitle">Raret&#233;s Saint Seiya</h2>
+          </div>
+          <p id="rarityCount" class="section-note"></p>
+        </div>
+        <div class="home-toolbar" aria-label="Recherche de raret&#233;">
+          <label class="search"><span>Recherche</span><input id="raritySearch" type="search" placeholder="R, SSR, SGR..." autocomplete="off" inputmode="search"></label>
+        </div>
+        <div id="rarityGrid" class="rarity-grid"></div>
+        <p id="emptyState" class="empty" hidden>Aucune raret&#233; ne correspond &#224; cette recherche.</p>
+      </section>
+    </main>
+    <footer><p>Kayoudex &middot; Saint Seiya &middot; Catalogue Kayou</p></footer>
+    <script src="./data/rarities-summary.js"></script><script src="./index-app.js?v=20261210"></script>
+  </body>
+</html>

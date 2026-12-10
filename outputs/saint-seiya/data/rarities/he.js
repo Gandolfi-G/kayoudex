@@ -1,0 +1,57 @@
+window.KAYOUDEX_RARITY = {"rarity":"HE","slug":"he","count":3,"seriesCount":1,"href":"./rarites/he.html"};
+window.KAYOUDEX_RARITY_CARDS = [
+  {
+    "id": "SSL-HE-01",
+    "reference": "SSL-HE-01",
+    "rarity": "HE",
+    "series": "Pack spécial",
+    "display": "Standard",
+    "variant": "",
+    "name": "Armures d or 01",
+    "type": "Carte",
+    "source": "Catalogue officiel Kayou, mini-programme WeChat",
+    "sourceCatalog": "特典包",
+    "image": "../assets/cards/he/SSL-HE-01.webp",
+    "fullImage": "../assets/cards/he/SSL-HE-01.webp",
+    "imageAlt": "Carte Saint Seiya SSL-HE-01 - Armures d or 01",
+    "imageWidth": 279,
+    "imageHeight": 392,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "SSL-HE-02",
+    "reference": "SSL-HE-02",
+    "rarity": "HE",
+    "series": "Pack spécial",
+    "display": "Standard",
+    "variant": "",
+    "name": "Chevaliers d or",
+    "type": "Carte",
+    "source": "Catalogue officiel Kayou, mini-programme WeChat",
+    "sourceCatalog": "特典包",
+    "image": "../assets/cards/he/SSL-HE-02.webp",
+    "fullImage": "../assets/cards/he/SSL-HE-02.webp",
+    "imageAlt": "Carte Saint Seiya SSL-HE-02 - Chevaliers d or",
+    "imageWidth": 279,
+    "imageHeight": 392,
+    "imageOrientation": "portrait"
+  },
+  {
+    "id": "SSL-HE-03",
+    "reference": "SSL-HE-03",
+    "rarity": "HE",
+    "series": "Pack spécial",
+    "display": "Standard",
+    "variant": "",
+    "name": "Armures d or 03",
+    "type": "Carte",
+    "source": "Catalogue officiel Kayou, mini-programme WeChat",
+    "sourceCatalog": "特典包",
+    "image": "../assets/cards/he/SSL-HE-03.webp",
+    "fullImage": "../assets/cards/he/SSL-HE-03.webp",
+    "imageAlt": "Carte Saint Seiya SSL-HE-03 - Armures d or 03",
+    "imageWidth": 279,
+    "imageHeight": 392,
+    "imageOrientation": "portrait"
+  }
+];

@@ -35,7 +35,7 @@
       <a class="rarity-card" href="${escapeHtml(rarity.href)}">
         <span class="rarity-code">${escapeHtml(rarity.rarity)}</span>
         <span class="rarity-meta">${rarity.count} cartes</span>
-        <span class="rarity-sub">${rarity.seriesCount} séries</span>
+        <span class="rarity-sub">${rarity.seriesCount} série${rarity.seriesCount > 1 ? "s" : ""}</span>
       </a>
     `).join("");
 

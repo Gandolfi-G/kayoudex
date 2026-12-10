@@ -1,0 +1,5513 @@
+{
+  "collection": "Saint Seiya",
+  "series": "Pack special",
+  "sourceCatalog": "特典包",
+  "source": "Catalogue officiel Kayou, mini-programme WeChat",
+  "expectedCount": 335,
+  "capturedAt": "2026-12-10",
+  "cards": [
+    {
+      "reference": "SSL-SE-01",
+      "rarity": "SE",
+      "name": "Ares",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 9
+    },
+    {
+      "reference": "SSL-SE-02",
+      "rarity": "SE",
+      "name": "Athena",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 9
+    },
+    {
+      "reference": "SSL-SE-03",
+      "rarity": "SE",
+      "name": "Poseidon",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 9
+    },
+    {
+      "reference": "SSL-SE-04",
+      "rarity": "SE",
+      "name": "Hades",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 9
+    },
+    {
+      "reference": "SSL-EM-01",
+      "rarity": "EM",
+      "name": "Mu du Belier",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-02",
+      "rarity": "EM",
+      "name": "Aldebaran du Taureau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-03",
+      "rarity": "EM",
+      "name": "Saga des Gemeaux",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-04",
+      "rarity": "EM",
+      "name": "Deathmask du Cancer",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-05",
+      "rarity": "EM",
+      "name": "Aiolia du Lion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-06",
+      "rarity": "EM",
+      "name": "Shaka de la Vierge",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-07",
+      "rarity": "EM",
+      "name": "Dohko de la Balance",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-08",
+      "rarity": "EM",
+      "name": "Milo du Scorpion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-09",
+      "rarity": "EM",
+      "name": "Aiolos du Sagittaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-10",
+      "rarity": "EM",
+      "name": "Shura du Capricorne",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-11",
+      "rarity": "EM",
+      "name": "Camus du Verseau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-EM-12",
+      "rarity": "EM",
+      "name": "Aphrodite des Poissons",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 366
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-01",
+      "rarity": "SGR",
+      "name": "Seiya de Pegase",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-02",
+      "rarity": "SGR",
+      "name": "Shiryu du Dragon",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-03",
+      "rarity": "SGR",
+      "name": "Hyoga du Cygne",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-04",
+      "rarity": "SGR",
+      "name": "Shun d Andromede",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-05",
+      "rarity": "SGR",
+      "name": "Ikki du Phenix",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-06",
+      "rarity": "SGR",
+      "name": "Mu du Belier",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-07",
+      "rarity": "SGR",
+      "name": "Aldebaran du Taureau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-08",
+      "rarity": "SGR",
+      "name": "Saga des Gemeaux",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-09",
+      "rarity": "SGR",
+      "name": "Deathmask du Cancer",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-10",
+      "rarity": "SGR",
+      "name": "Aiolia du Lion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-11",
+      "rarity": "SGR",
+      "name": "Shaka de la Vierge",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-12",
+      "rarity": "SGR",
+      "name": "Dohko de la Balance",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-13",
+      "rarity": "SGR",
+      "name": "Milo du Scorpion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-14",
+      "rarity": "SGR",
+      "name": "Aiolos du Sagittaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-15",
+      "rarity": "SGR",
+      "name": "Shura du Capricorne",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-16",
+      "rarity": "SGR",
+      "name": "Camus du Verseau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-PARALLEL-SGR-17",
+      "rarity": "SGR",
+      "name": "Aphrodite des Poissons",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "Parallele",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 40
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-01",
+      "rarity": "Echange",
+      "name": "Carte d echange 01",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-02",
+      "rarity": "Echange",
+      "name": "Carte d echange 02",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-03",
+      "rarity": "Echange",
+      "name": "Carte d echange 03",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-04",
+      "rarity": "Echange",
+      "name": "Carte d echange 04",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-05",
+      "rarity": "Echange",
+      "name": "Carte d echange 05",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-06",
+      "rarity": "Echange",
+      "name": "Carte d echange 06",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-07",
+      "rarity": "Echange",
+      "name": "Carte d echange 07",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-08",
+      "rarity": "Echange",
+      "name": "Carte d echange 08",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-09",
+      "rarity": "Echange",
+      "name": "Carte d echange 09",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-10",
+      "rarity": "Echange",
+      "name": "Carte d echange 10",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-11",
+      "rarity": "Echange",
+      "name": "Carte d echange 11",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-12",
+      "rarity": "Echange",
+      "name": "Carte d echange 12",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-13",
+      "rarity": "Echange",
+      "name": "Carte d echange 13",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-14",
+      "rarity": "Echange",
+      "name": "Carte d echange 14",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-15",
+      "rarity": "Echange",
+      "name": "Carte d echange 15",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-16",
+      "rarity": "Echange",
+      "name": "Carte d echange 16",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-REDEMPTIONCARD-17",
+      "rarity": "Echange",
+      "name": "Carte d echange 17",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-EL-01",
+      "rarity": "EL",
+      "name": "Mu du Belier",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-02",
+      "rarity": "EL",
+      "name": "Aldebaran du Taureau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-03",
+      "rarity": "EL",
+      "name": "Saga des Gemeaux",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-04",
+      "rarity": "EL",
+      "name": "Deathmask du Cancer",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-05",
+      "rarity": "EL",
+      "name": "Aiolia du Lion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-06",
+      "rarity": "EL",
+      "name": "Shaka de la Vierge",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-07",
+      "rarity": "EL",
+      "name": "Dohko de la Balance",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-08",
+      "rarity": "EL",
+      "name": "Milo du Scorpion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-09",
+      "rarity": "EL",
+      "name": "Aiolos du Sagittaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-10",
+      "rarity": "EL",
+      "name": "Shura du Capricorne",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-11",
+      "rarity": "EL",
+      "name": "Camus du Verseau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-EL-12",
+      "rarity": "EL",
+      "name": "Aphrodite des Poissons",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECR-CS0",
+      "rarity": "SEC",
+      "name": "Bronze Saints - edition cachee 01",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECR-CSG0",
+      "rarity": "SEC",
+      "name": "Gold Saints - edition cachee 02",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECR-CA0",
+      "rarity": "SEC",
+      "name": "Hilda et les guerriers divins - edition cachee 03",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECR-CP0",
+      "rarity": "SEC",
+      "name": "Poseidon - edition cachee 04",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECR-CH0",
+      "rarity": "SEC",
+      "name": "Chevaliers d or - edition cachee 05",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECSSR-0",
+      "rarity": "SEC",
+      "name": "Athena - edition cachee 06",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECMR-0",
+      "rarity": "SEC",
+      "name": "Saint Seiya 40e anniversaire - edition cachee 07",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECHE-01",
+      "rarity": "SEC",
+      "name": "Armures d or - edition cachee 08",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECHE-02",
+      "rarity": "SEC",
+      "name": "Chevaliers d or - edition cachee 09",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECHE-03",
+      "rarity": "SEC",
+      "name": "Armures d or - edition cachee 10",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECSR-0",
+      "rarity": "SEC",
+      "name": "Seiya de Pegase - edition cachee 11",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SECQR-0",
+      "rarity": "SEC",
+      "name": "SD Saint - edition cachee 12",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-MA-01",
+      "rarity": "MA",
+      "name": "Saori Kido et Seiya",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-02",
+      "rarity": "MA",
+      "name": "Shura et Shiryu",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-03",
+      "rarity": "MA",
+      "name": "Hyoga et Camus",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-04",
+      "rarity": "MA",
+      "name": "Ares et Aiolos",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-05",
+      "rarity": "MA",
+      "name": "Aiolia et Aiolos",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-06",
+      "rarity": "MA",
+      "name": "Milo et Camus",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-07",
+      "rarity": "MA",
+      "name": "Siegfried et Seiya",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-08",
+      "rarity": "MA",
+      "name": "Sion et Mu",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-09",
+      "rarity": "MA",
+      "name": "Saga et Kanon",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-10",
+      "rarity": "MA",
+      "name": "Shaka et Saga",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-11",
+      "rarity": "MA",
+      "name": "Sion et Dohko",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-12",
+      "rarity": "MA",
+      "name": "Shaka et Saori Kido",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-13",
+      "rarity": "MA",
+      "name": "Ikki et Shun",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-14",
+      "rarity": "MA",
+      "name": "Sorrento et Julian Solo",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-15",
+      "rarity": "MA",
+      "name": "Hypnos et Thanatos",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-16",
+      "rarity": "MA",
+      "name": "Seiya et Hades",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-17",
+      "rarity": "MA",
+      "name": "Aiolia, Ares et Shaka",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-18",
+      "rarity": "MA",
+      "name": "Shura, Saga et Camus",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-19",
+      "rarity": "MA",
+      "name": "Milo, Mu et Aiolia",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-MA-20",
+      "rarity": "MA",
+      "name": "Hades, Athena et Poseidon",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 86
+    },
+    {
+      "reference": "SSL-SGR-01",
+      "rarity": "SGR",
+      "name": "Seiya de Pegase",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-02",
+      "rarity": "SGR",
+      "name": "Shiryu du Dragon",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-03",
+      "rarity": "SGR",
+      "name": "Hyoga du Cygne",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-04",
+      "rarity": "SGR",
+      "name": "Shun d Andromede",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-05",
+      "rarity": "SGR",
+      "name": "Ikki du Phenix",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-06",
+      "rarity": "SGR",
+      "name": "Mu du Belier",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-07",
+      "rarity": "SGR",
+      "name": "Aldebaran du Taureau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-08",
+      "rarity": "SGR",
+      "name": "Saga des Gemeaux",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-09",
+      "rarity": "SGR",
+      "name": "Deathmask du Cancer",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-10",
+      "rarity": "SGR",
+      "name": "Aiolia du Lion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-11",
+      "rarity": "SGR",
+      "name": "Shaka de la Vierge",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-12",
+      "rarity": "SGR",
+      "name": "Dohko de la Balance",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-13",
+      "rarity": "SGR",
+      "name": "Milo du Scorpion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-14",
+      "rarity": "SGR",
+      "name": "Aiolos du Sagittaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-15",
+      "rarity": "SGR",
+      "name": "Shura du Capricorne",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-16",
+      "rarity": "SGR",
+      "name": "Camus du Verseau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-SGR-17",
+      "rarity": "SGR",
+      "name": "Aphrodite des Poissons",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BMR-01",
+      "rarity": "BMR",
+      "name": "Mu du Belier",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-02",
+      "rarity": "BMR",
+      "name": "Aldebaran du Taureau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-03",
+      "rarity": "BMR",
+      "name": "Saga des Gemeaux",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-04",
+      "rarity": "BMR",
+      "name": "Deathmask du Cancer",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-05",
+      "rarity": "BMR",
+      "name": "Aiolia du Lion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-06",
+      "rarity": "BMR",
+      "name": "Shaka de la Vierge",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-07",
+      "rarity": "BMR",
+      "name": "Dohko de la Balance",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-08",
+      "rarity": "BMR",
+      "name": "Milo du Scorpion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-09",
+      "rarity": "BMR",
+      "name": "Aiolos du Sagittaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-10",
+      "rarity": "BMR",
+      "name": "Shura du Capricorne",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-11",
+      "rarity": "BMR",
+      "name": "Camus du Verseau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BMR-12",
+      "rarity": "BMR",
+      "name": "Aphrodite des Poissons",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 243
+    },
+    {
+      "reference": "SSL-BTR-01",
+      "rarity": "BTR",
+      "name": "Seiya de Pegase - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-02",
+      "rarity": "BTR",
+      "name": "Shiryu du Dragon - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-03",
+      "rarity": "BTR",
+      "name": "Hyoga du Cygne - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-04",
+      "rarity": "BTR",
+      "name": "Shun d Andromede - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-05",
+      "rarity": "BTR",
+      "name": "Ikki du Phenix - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-06",
+      "rarity": "BTR",
+      "name": "Mu du Belier - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-07",
+      "rarity": "BTR",
+      "name": "Aldebaran du Taureau - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-08",
+      "rarity": "BTR",
+      "name": "Saga des Gemeaux - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-09",
+      "rarity": "BTR",
+      "name": "Deathmask du Cancer - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-10",
+      "rarity": "BTR",
+      "name": "Aiolia du Lion - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-11",
+      "rarity": "BTR",
+      "name": "Shaka de la Vierge - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-12",
+      "rarity": "BTR",
+      "name": "Dohko de la Balance - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-13",
+      "rarity": "BTR",
+      "name": "Milo du Scorpion - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-14",
+      "rarity": "BTR",
+      "name": "Aiolos du Sagittaire - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-15",
+      "rarity": "BTR",
+      "name": "Shura du Capricorne - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-16",
+      "rarity": "BTR",
+      "name": "Camus du Verseau - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-17",
+      "rarity": "BTR",
+      "name": "Aphrodite des Poissons - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-BTR-18",
+      "rarity": "BTR",
+      "name": "Ares - 40e anniversaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ],
+      "printRun": 145
+    },
+    {
+      "reference": "SSL-HE-01",
+      "rarity": "HE",
+      "name": "Armures d or 01",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-HE-02",
+      "rarity": "HE",
+      "name": "Chevaliers d or",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-HE-03",
+      "rarity": "HE",
+      "name": "Armures d or 03",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-MR-01",
+      "rarity": "MR",
+      "name": "VHS 01 - Chevaliers de bronze",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-MR-02",
+      "rarity": "MR",
+      "name": "VHS 02 - Le Sanctuaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-MR-03",
+      "rarity": "MR",
+      "name": "VHS 03 - Chevaliers d or",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-MR-04",
+      "rarity": "MR",
+      "name": "VHS 04 - Asgard",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-MR-05",
+      "rarity": "MR",
+      "name": "VHS 05 - Poseidon",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-MR-06",
+      "rarity": "MR",
+      "name": "VHS 06 - Chevaliers de bronze",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-MR-07",
+      "rarity": "MR",
+      "name": "VHS 07 - Hades, Le Sanctuaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-MR-08",
+      "rarity": "MR",
+      "name": "VHS 08 - Hades, Inferno",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-MR-09",
+      "rarity": "MR",
+      "name": "VHS 09 - Hades, Elysion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-01",
+      "rarity": "QR",
+      "name": "Mu",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-02",
+      "rarity": "QR",
+      "name": "Aldebaran",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-03",
+      "rarity": "QR",
+      "name": "Saga",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-04",
+      "rarity": "QR",
+      "name": "Deathmask",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-05",
+      "rarity": "QR",
+      "name": "Aiolia",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-06",
+      "rarity": "QR",
+      "name": "Shaka",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-07",
+      "rarity": "QR",
+      "name": "Dohko",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-08",
+      "rarity": "QR",
+      "name": "Milo",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-09",
+      "rarity": "QR",
+      "name": "Aiolos",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-10",
+      "rarity": "QR",
+      "name": "Shura",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-11",
+      "rarity": "QR",
+      "name": "Camus",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-12",
+      "rarity": "QR",
+      "name": "Aphrodite",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-13",
+      "rarity": "QR",
+      "name": "Chevaliers d or",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-14",
+      "rarity": "QR",
+      "name": "Athena et les chevaliers de bronze",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-15",
+      "rarity": "QR",
+      "name": "Chevaliers de bronze",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-16",
+      "rarity": "QR",
+      "name": "Anciens chevaliers d or",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-17",
+      "rarity": "QR",
+      "name": "Juges des Enfers et Pandore",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-18",
+      "rarity": "QR",
+      "name": "Hypnos et Thanatos",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-QR-19",
+      "rarity": "QR",
+      "name": "Hades",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-01",
+      "rarity": "SSR",
+      "name": "Seiya",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-02",
+      "rarity": "SSR",
+      "name": "Seiya",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-03",
+      "rarity": "SSR",
+      "name": "Shiryu",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-04",
+      "rarity": "SSR",
+      "name": "Hyoga",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-05",
+      "rarity": "SSR",
+      "name": "Shun",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-06",
+      "rarity": "SSR",
+      "name": "Ikki",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-07",
+      "rarity": "SSR",
+      "name": "Mu",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-08",
+      "rarity": "SSR",
+      "name": "Aldebaran",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-09",
+      "rarity": "SSR",
+      "name": "Saga",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-10",
+      "rarity": "SSR",
+      "name": "Deathmask",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-11",
+      "rarity": "SSR",
+      "name": "Aiolia",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-12",
+      "rarity": "SSR",
+      "name": "Shaka",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-13",
+      "rarity": "SSR",
+      "name": "Dohko",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-14",
+      "rarity": "SSR",
+      "name": "Milo",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-15",
+      "rarity": "SSR",
+      "name": "Shura",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-16",
+      "rarity": "SSR",
+      "name": "Camus",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-17",
+      "rarity": "SSR",
+      "name": "Aphrodite",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-18",
+      "rarity": "SSR",
+      "name": "Shion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-19",
+      "rarity": "SSR",
+      "name": "Kanon",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-20",
+      "rarity": "SSR",
+      "name": "Athena - Saori Kido",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-21",
+      "rarity": "SSR",
+      "name": "Poseidon - Julian Solo",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SSR-22",
+      "rarity": "SSR",
+      "name": "Hades",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-01",
+      "rarity": "UR",
+      "name": "Seiya",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-02",
+      "rarity": "UR",
+      "name": "Shiryu",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-03",
+      "rarity": "UR",
+      "name": "Hyoga",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-04",
+      "rarity": "UR",
+      "name": "Shun",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-05",
+      "rarity": "UR",
+      "name": "Ikki",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-06",
+      "rarity": "UR",
+      "name": "Mu",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-07",
+      "rarity": "UR",
+      "name": "Aldebaran",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-08",
+      "rarity": "UR",
+      "name": "Saga",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-09",
+      "rarity": "UR",
+      "name": "Deathmask",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-10",
+      "rarity": "UR",
+      "name": "Aiolia",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-11",
+      "rarity": "UR",
+      "name": "Shaka",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-12",
+      "rarity": "UR",
+      "name": "Dohko",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-13",
+      "rarity": "UR",
+      "name": "Milo",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-14",
+      "rarity": "UR",
+      "name": "Aiolos",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-15",
+      "rarity": "UR",
+      "name": "Shura",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-16",
+      "rarity": "UR",
+      "name": "Camus",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-17",
+      "rarity": "UR",
+      "name": "Aphrodite",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-18",
+      "rarity": "UR",
+      "name": "Ares",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-19",
+      "rarity": "UR",
+      "name": "Athena - Saori Kido",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-20",
+      "rarity": "UR",
+      "name": "Thor",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-21",
+      "rarity": "UR",
+      "name": "Fenrir",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-22",
+      "rarity": "UR",
+      "name": "Hagen",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-23",
+      "rarity": "UR",
+      "name": "Mime",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-24",
+      "rarity": "UR",
+      "name": "Syd",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-25",
+      "rarity": "UR",
+      "name": "Bud",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-26",
+      "rarity": "UR",
+      "name": "Alberich",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-27",
+      "rarity": "UR",
+      "name": "Siegfried",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-28",
+      "rarity": "UR",
+      "name": "Hilda",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-29",
+      "rarity": "UR",
+      "name": "Baian",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-30",
+      "rarity": "UR",
+      "name": "Io",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-31",
+      "rarity": "UR",
+      "name": "Krishna",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-32",
+      "rarity": "UR",
+      "name": "Kasa",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-33",
+      "rarity": "UR",
+      "name": "Isaac",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-34",
+      "rarity": "UR",
+      "name": "Sorrento",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-35",
+      "rarity": "UR",
+      "name": "Kanon",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-36",
+      "rarity": "UR",
+      "name": "Poseidon - Julian Solo",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-37",
+      "rarity": "UR",
+      "name": "Kanon - Gemeaux",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-38",
+      "rarity": "UR",
+      "name": "Athena - Saori Kido",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-39",
+      "rarity": "UR",
+      "name": "Shion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-40",
+      "rarity": "UR",
+      "name": "Aiakos",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-41",
+      "rarity": "UR",
+      "name": "Minos",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-42",
+      "rarity": "UR",
+      "name": "Rhadamanthe",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-43",
+      "rarity": "UR",
+      "name": "Thanatos",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-44",
+      "rarity": "UR",
+      "name": "Hypnos",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-UR-45",
+      "rarity": "UR",
+      "name": "Hades",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-01",
+      "rarity": "SR",
+      "name": "Hades - Saga, Shura et Camus",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-02",
+      "rarity": "SR",
+      "name": "Hades - Episode 4",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-03",
+      "rarity": "SR",
+      "name": "Hades - Shaka",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-04",
+      "rarity": "SR",
+      "name": "Hades - Episode 13",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-05",
+      "rarity": "SR",
+      "name": "Hades - Dohko et Shion",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-06",
+      "rarity": "SR",
+      "name": "Hades - Mu et Myu",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-07",
+      "rarity": "SR",
+      "name": "Hades - Shaka dans le jardin des sals",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-08",
+      "rarity": "SR",
+      "name": "Hades - Athena",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-09",
+      "rarity": "SR",
+      "name": "Hades - Athena Exclamation",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-10",
+      "rarity": "SR",
+      "name": "Hades - Mu, Aiolia et Milo",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-11",
+      "rarity": "SR",
+      "name": "Hades - Athena et Saga",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-12",
+      "rarity": "SR",
+      "name": "Hades - Shion",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-13",
+      "rarity": "SR",
+      "name": "Hades - Chevaliers de bronze",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-14",
+      "rarity": "SR",
+      "name": "Hades - Chevaliers d or",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-15",
+      "rarity": "SR",
+      "name": "Hades - Ikki et Pandore",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-16",
+      "rarity": "SR",
+      "name": "Hades - Hades et Ikki",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-17",
+      "rarity": "SR",
+      "name": "Hades - Chevaliers d or reunis",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-18",
+      "rarity": "SR",
+      "name": "Hades - Le mur des lamentations",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-19",
+      "rarity": "SR",
+      "name": "Hades - Ikki et Pandore a Elysion",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-20",
+      "rarity": "SR",
+      "name": "Hades - Seiya et Thanatos",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-21",
+      "rarity": "SR",
+      "name": "Hades - Armures d or a Elysion",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-22",
+      "rarity": "SR",
+      "name": "Hades - Pegasus Forever",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-SR-23",
+      "rarity": "SR",
+      "name": "Hades - Athena et les chevaliers de bronze",
+      "crop": [
+        60,
+        210,
+        340,
+        411
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS01",
+      "rarity": "R",
+      "name": "Sanctuaire - Seiya",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS02",
+      "rarity": "R",
+      "name": "Sanctuaire - Shiryu",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS03",
+      "rarity": "R",
+      "name": "Sanctuaire - Hyoga",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS04",
+      "rarity": "R",
+      "name": "Sanctuaire - Shun",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS05",
+      "rarity": "R",
+      "name": "Sanctuaire - Ikki",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS06",
+      "rarity": "R",
+      "name": "Sanctuaire - Chevaliers d acier",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS07",
+      "rarity": "R",
+      "name": "Sanctuaire - Chevaliers noirs",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS08",
+      "rarity": "R",
+      "name": "Sanctuaire - Marine",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS09",
+      "rarity": "R",
+      "name": "Sanctuaire - Shaina",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS10",
+      "rarity": "R",
+      "name": "Sanctuaire - Misty",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS11",
+      "rarity": "R",
+      "name": "Sanctuaire - Algol",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS12",
+      "rarity": "R",
+      "name": "Sanctuaire - Mu et Kiki",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS13",
+      "rarity": "R",
+      "name": "Sanctuaire - Vieux Maitre Dohko",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS14",
+      "rarity": "R",
+      "name": "Sanctuaire - Chevaliers de bronze",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS15",
+      "rarity": "R",
+      "name": "Sanctuaire - Chevaliers de bronze en combat",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS16",
+      "rarity": "R",
+      "name": "Sanctuaire - Chevaliers de bronze reunis",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CS17",
+      "rarity": "R",
+      "name": "Sanctuaire - Chevaliers de bronze portraits",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG01",
+      "rarity": "R",
+      "name": "Douze maisons - Mu",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG02",
+      "rarity": "R",
+      "name": "Douze maisons - Aldebaran",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG03",
+      "rarity": "R",
+      "name": "Douze maisons - Saga",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG04",
+      "rarity": "R",
+      "name": "Douze maisons - Deathmask",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG05",
+      "rarity": "R",
+      "name": "Douze maisons - Aiolia",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG06",
+      "rarity": "R",
+      "name": "Douze maisons - Shaka",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG07",
+      "rarity": "R",
+      "name": "Douze maisons - Dohko",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG08",
+      "rarity": "R",
+      "name": "Douze maisons - Milo",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG09",
+      "rarity": "R",
+      "name": "Douze maisons - Aiolos",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG10",
+      "rarity": "R",
+      "name": "Douze maisons - Shura",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG11",
+      "rarity": "R",
+      "name": "Douze maisons - Camus",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CSG12",
+      "rarity": "R",
+      "name": "Douze maisons - Aphrodite",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA01",
+      "rarity": "R",
+      "name": "Asgard - Seiya",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA02",
+      "rarity": "R",
+      "name": "Asgard - Shiryu",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA03",
+      "rarity": "R",
+      "name": "Asgard - Hyoga",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA04",
+      "rarity": "R",
+      "name": "Asgard - Shun",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA05",
+      "rarity": "R",
+      "name": "Asgard - Ikki",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA06",
+      "rarity": "R",
+      "name": "Asgard - Thor",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA07",
+      "rarity": "R",
+      "name": "Asgard - Fenrir",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA08",
+      "rarity": "R",
+      "name": "Asgard - Hagen",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA09",
+      "rarity": "R",
+      "name": "Asgard - Mime",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA10",
+      "rarity": "R",
+      "name": "Asgard - Syd",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA11",
+      "rarity": "R",
+      "name": "Asgard - Bud",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA12",
+      "rarity": "R",
+      "name": "Asgard - Alberich",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CA13",
+      "rarity": "R",
+      "name": "Asgard - Siegfried",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP01",
+      "rarity": "R",
+      "name": "Poseidon - Seiya",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP02",
+      "rarity": "R",
+      "name": "Poseidon - Shiryu",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP03",
+      "rarity": "R",
+      "name": "Poseidon - Hyoga",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP04",
+      "rarity": "R",
+      "name": "Poseidon - Shun",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP05",
+      "rarity": "R",
+      "name": "Poseidon - Ikki",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP06",
+      "rarity": "R",
+      "name": "Poseidon - Baian",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP07",
+      "rarity": "R",
+      "name": "Poseidon - Io",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP08",
+      "rarity": "R",
+      "name": "Poseidon - Krishna",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP09",
+      "rarity": "R",
+      "name": "Poseidon - Kasa",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP10",
+      "rarity": "R",
+      "name": "Poseidon - Isaac",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP11",
+      "rarity": "R",
+      "name": "Poseidon - Sorrento",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP12",
+      "rarity": "R",
+      "name": "Poseidon - Kanon",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP13",
+      "rarity": "R",
+      "name": "Poseidon - Seiya du Sagittaire",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP14",
+      "rarity": "R",
+      "name": "Poseidon - Shiryu de la Balance",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CP15",
+      "rarity": "R",
+      "name": "Poseidon - Hyoga du Verseau",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH01",
+      "rarity": "R",
+      "name": "Hades - Seiya",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH02",
+      "rarity": "R",
+      "name": "Hades - Shiryu",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH03",
+      "rarity": "R",
+      "name": "Hades - Hyoga",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH04",
+      "rarity": "R",
+      "name": "Hades - Shun",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH05",
+      "rarity": "R",
+      "name": "Hades - Ikki",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH06",
+      "rarity": "R",
+      "name": "Hades - Shion",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH07",
+      "rarity": "R",
+      "name": "Hades - Saga",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH08",
+      "rarity": "R",
+      "name": "Hades - Deathmask",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH09",
+      "rarity": "R",
+      "name": "Hades - Shura",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH10",
+      "rarity": "R",
+      "name": "Hades - Camus",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH11",
+      "rarity": "R",
+      "name": "Hades - Aphrodite",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH12",
+      "rarity": "R",
+      "name": "Hades - Orphee",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH13",
+      "rarity": "R",
+      "name": "Hades - Pandore",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH14",
+      "rarity": "R",
+      "name": "Hades - Aiakos",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH15",
+      "rarity": "R",
+      "name": "Hades - Minos",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    },
+    {
+      "reference": "SSL-R-CH16",
+      "rarity": "R",
+      "name": "Hades - Rhadamanthe",
+      "crop": [
+        61,
+        115,
+        340,
+        507
+      ],
+      "variant": "",
+      "viewport": [
+        400,
+        773
+      ]
+    }
+  ],
+  "sourceChecklistCount": 194,
+  "expectedGroups": {
+    "SE": 4,
+    "EM": 12,
+    "SGR": 34,
+    "Echange": 17,
+    "EL": 12,
+    "SEC": 12,
+    "MA": 20,
+    "BMR": 12,
+    "BTR": 18,
+    "HE": 3,
+    "MR": 9,
+    "QR": 19,
+    "SSR": 22,
+    "UR": 45,
+    "SR": 23,
+    "R": 73
+  }
+}

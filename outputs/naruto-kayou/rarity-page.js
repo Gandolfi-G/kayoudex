@@ -353,7 +353,7 @@
   }
 
   fillSelect(seriesFilter, "Toutes les séries", uniqueValues("series"));
-  fillSelect(displayFilter, "Tous les displays", uniqueValues("display"));
+  fillSelect(displayFilter, document.body.dataset.displayFilterLabel || "Tous les displays", uniqueValues("display"));
   [searchInput, seriesFilter, displayFilter, ownershipFilter].forEach((control) => control.addEventListener("input", render));
   clearFilters.addEventListener("click", () => {
     searchInput.value = "";
