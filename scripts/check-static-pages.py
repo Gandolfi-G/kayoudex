@@ -4,6 +4,7 @@ from urllib.parse import unquote, urlsplit
 
 
 ROOT = Path(__file__).resolve().parent.parent
+assert (ROOT / 'CNAME').read_text(encoding='ascii').splitlines() == ['kayoudex.com']
 
 
 class PageChecker(HTMLParser):
